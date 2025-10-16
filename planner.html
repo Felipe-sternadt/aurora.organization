@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurora — Assistente de Tarefas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="planner-page">
+  <canvas id="bgCanvas"></canvas>
+
+  <nav class="navbar">
+    <div class="logo" onclick="window.location.href='index.html'">Aurora</div>
+    <div class="nav-links">
+      <a href="index.html">Início</a>
+      <a href="kanban.html">Quadro</a>
+    </div>
+  </nav>
+
+  <main class="planner-container fade-up">
+    <h1>Assistente de Organização</h1>
+    <p class="muted">Adicione tarefas com peso e prazo, e veja seu dia otimizado automaticamente.</p>
+
+    <div class="task-creator">
+      <input type="text" id="taskName" placeholder="Nome da tarefa..." />
+      <input type="number" id="taskWeight" placeholder="Peso (1-10)" />
+      <input type="date" id="taskDeadline" />
+      <button id="addTaskBtn" class="cta small">Adicionar</button>
+    </div>
+
+    <div id="tasksList" class="task-list glass"></div>
+
+    <button id="generateScheduleBtn" class="cta large">Gerar Cronograma</button>
+
+    <section id="scheduleSection" hidden class="glass schedule-section">
+      <h2>Cronograma do Dia</h2>
+      <ul id="scheduleList"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">© 2025 Aurora — Organização com Cinema</footer>
+  <script src="script.js"></script>
+</body>
+</html>

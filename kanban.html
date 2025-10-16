@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurora — Quadro de Tarefas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="kanban-page">
+  <canvas id="bgCanvas"></canvas>
+
+  <nav class="navbar">
+    <div class="logo" onclick="window.location.href='index.html'">Aurora</div>
+    <div class="nav-links">
+      <a href="index.html">Início</a>
+      <a href="planner.html">Planner</a>
+      <a href="kanban.html" class="active">Quadro</a>
+    </div>
+  </nav>
+
+  <main class="kanban-container fade-up">
+    <h1>Quadro de Tarefas</h1>
+    <p class="muted">Arraste, solte, edite e exclua — tudo salvo localmente.</p>
+
+    <div class="task-creator">
+      <input type="text" id="taskInput" placeholder="Nova tarefa..." />
+      <button id="addTaskBtn" class="cta small">Adicionar</button>
+    </div>
+
+    <div class="board-columns">
+      <div class="column glass" data-status="todo">
+        <h2>A Fazer</h2>
+        <div class="task-area" id="todo"></div>
+      </div>
+      <div class="column glass" data-status="progress">
+        <h2>Em Progresso</h2>
+        <div class="task-area" id="progress"></div>
+      </div>
+      <div class="column glass" data-status="done">
+        <h2>Concluído</h2>
+        <div class="task-area" id="done"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">© 2025 Aurora — Organização com Cinema</footer>
+  <script src="script.js"></script>
+</body>
+</html>
